@@ -1,0 +1,16 @@
+C_rate,Cooling condition,h_W_m2K,Maximum temperature difference_C
+1C,Weak natural convection,2.0,0.1468294782133519
+1C,Natural convection,4.1,0.2227839688339266
+1C,Enhanced cooling,8.0,0.32958384945812114
+1C,Moderate forced cooling,15.0,0.45397423851420626
+1C,Strong forced cooling,30.0,0.5996575045063004
+3C,Weak natural convection,2.0,0.5412752769241287
+3C,Natural convection,4.1,0.7825221367161816
+3C,Enhanced cooling,8.0,1.1515113509161523
+3C,Moderate forced cooling,15.0,1.636975832681646
+3C,Strong forced cooling,30.0,2.265457883042451
+5C,Weak natural convection,2.0,0.9463613228119776
+5C,Natural convection,4.1,1.2788073320689541
+5C,Enhanced cooling,8.0,1.8035982895688996
+5C,Moderate forced cooling,15.0,2.523304893186644
+5C,Strong forced cooling,30.0,3.5096672459385907
