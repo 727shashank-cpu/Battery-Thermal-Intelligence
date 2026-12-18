@@ -70,13 +70,13 @@ Investigation of three major heat-generation contributions:
 - Reversible heat
 
 Total heat generation is represented as:
-
 \[
-\dot Q_{\mathrm{total}} =
+\dot Q_{\mathrm{total}}=
 \dot Q_{\mathrm{reaction}}+
 \dot Q_{\mathrm{ohmic}}+
 \dot Q_{\mathrm{reversible}}
 \]
+
 
 ### 4.5 Two-Node Thermal Modelling
 
